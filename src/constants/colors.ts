@@ -1,0 +1,15 @@
+export const Colors = {
+  primary: '#2E7D32',
+  primaryLight: 'rgba(46, 125, 50, 0.12)',
+  primaryBorder: 'rgba(46, 125, 50, 0.3)',
+  orange: '#F57C00',
+  blue: '#1565C0',
+  blueLight: '#2196F3',
+  red: '#E53935',
+  grey: '#6B6B6B',
+  greyLight: '#9E9E9E',
+  greyBorder: '#E0E0E0',
+  background: '#F5F5F5',
+  card: '#FFFFFF',
+  text: '#1B1B1B',
+};
